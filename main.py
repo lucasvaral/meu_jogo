@@ -210,7 +210,7 @@ while rodando:
             pygame.draw.rect(tela, (255, 0, 0), (meteoro_x, meteoro_y, 50, 50))
             
         desenhar_texto(tela, f"Pontos: {pontos}", 30, BRANCO, 20, 20)
-        desenhar_texto(tela, "Pressione ESPACO para pausar.", 16, CINZA, 20, 660)
+        desenhar_texto(tela, "Press Space to Pause Game.", 16, CINZA, 20, 660)
         
         if estado_atual == PAUSADO:
             desenhar_texto(tela, "PAUSE", 80, AMARELO, 380, 300)
